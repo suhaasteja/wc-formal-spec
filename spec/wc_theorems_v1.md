@@ -1,4 +1,6 @@
-# Lean 4 Formal Specification and Theorems for `wc`
+# Lean 4 Formal Specification and Theorems for `wc` (v1 — historical)
+
+> **Superseded.** This was the initial markdown draft. The canonical, compilable Lean 4 source is in `lean/` (WcCore.lean, WcEdgeCases.lean, WcFlags.lean, WcSyscall.lean). Theorem 2 here has an unresolved `sorry` that is fixed in `lean/WcCore.lean`.
 
 This document contains a formal representation of the POSIX `wc` utility specification in Lean 4. It models the core counting properties and states/proves mathematical properties (theorems) that any compliant implementation of `wc` must satisfy.
 

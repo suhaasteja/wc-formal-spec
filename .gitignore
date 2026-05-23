@@ -1,0 +1,13 @@
+# Generated at runtime by run_tests.py — do not commit
+test_files/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Lean build artifacts
+lean/.lake/
+lean/build/
